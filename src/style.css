@@ -1,0 +1,32 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#f8e9cf;font-family:Mukta,sans-serif;font-weight:300}
+.hero{height:600vh}
+.view{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;--x:50%;--y:45%}
+.bg{position:absolute;inset:0;background:radial-gradient(ellipse 45% 40% at 50% 58%,#a8561a,#2a1204 55%,#000 100%)}
+.word{position:absolute;left:50%;top:7%;font:400 min(24vw,19vh)/.95 'Rozha One',serif;color:#f4efe3;text-align:center;white-space:nowrap}
+.word span{display:block}
+.stage{position:absolute;left:50%;bottom:0;width:min(118vw,59vh);aspect-ratio:736/1104;transform-origin:50% 62%;transform:translateX(-50%)}
+.pot,.part{position:absolute}
+.part img{width:100%;height:100%;filter:drop-shadow(0 calc(var(--lift,0)*30px) calc(var(--lift,0)*18px) rgb(0 0 0/calc(var(--lift,0)*.75)))}
+figcaption{position:absolute;left:50%;bottom:100%;translate:-50% 0;rotate:var(--r);opacity:var(--label,0);white-space:nowrap;font-weight:500;font-size:clamp(12px,1.7vh,18px);text-shadow:0 2px 8px #000,0 0 4px #000;border-bottom:1px solid #eaa62b}
+.light{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--x) var(--y),#ffb04a1f,transparent 30%),radial-gradient(ellipse 65% 75% at 50% 60%,transparent 35%,#050201e8 100%),linear-gradient(#050201aa,transparent 25%,transparent 75%,#050201cc)}
+.steam i{position:absolute;left:38%;top:22%;width:18%;height:22%;border-radius:50%;background:#fff3;filter:blur(30px);opacity:0;animation:steam 6s linear infinite}
+.steam i:nth-child(2){left:50%;animation-delay:-2s}.steam i:nth-child(3){left:44%;animation-delay:-4s}
+@keyframes steam{30%{opacity:.7}to{transform:translate(20%,-140%) scale(1.8);opacity:0}}
+.bokeh i{position:absolute;width:12px;height:12px;border-radius:50%;background:#e8941f;filter:blur(6px);left:8%;top:70%;animation:float 7s ease-in-out infinite alternate}
+.bokeh i:nth-child(2){left:88%;top:35%;width:28px;height:28px;filter:blur(12px);animation-delay:-2s}
+.bokeh i:nth-child(3){left:78%;top:80%;background:#4d7a1f;width:44px;height:22px}
+.bokeh i:nth-child(4){left:15%;top:22%;animation-delay:-4s}
+@keyframes float{to{transform:translate(20px,-40px) rotate(40deg)}}
+.copy{position:absolute;left:6%;bottom:8%;max-width:22rem;text-shadow:0 2px 12px #000}
+.copy p{font-size:1.25rem;line-height:1.45}
+.copy span{display:block;margin-top:.8rem;color:#eaa62b}
+h2{font:400 clamp(2rem,4vw,3.4rem)/1.1 'Rozha One',serif;margin-bottom:.6rem}
+.c2,.c3{opacity:0}.c2{top:7%;bottom:auto}
+.c3{visibility:hidden}
+.c3 a{display:inline-block;background:#eaa62b;color:#1b0c02;padding:.7rem 1.8rem;font-weight:500;text-decoration:none;text-shadow:none}
+.c3 a:focus-visible{outline:3px solid #fff}
+@media(prefers-reduced-motion:reduce){.steam,.bokeh{display:none}}
+.part-smoke{animation:drift 5s ease-in-out infinite alternate;transform-origin:50% 100%}
+@keyframes drift{to{transform:translateY(-2%) scale(1.04,1.06);opacity:.7}}
+@media(prefers-reduced-motion:reduce){.part-smoke{animation:none}}
